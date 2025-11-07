@@ -1,0 +1,14 @@
+:root {
+  --brand-green: #2e7d32;
+  --brand-dark: #0d1b0e;
+  --brand-light: #e8f5e9;
+}
+.bg-brand { background: var(--brand-dark); }
+.bg-brand-soft { background: var(--brand-light); }
+.btn-success { background-color: var(--brand-green); border-color: var(--brand-green); }
+.btn-success:hover { filter: brightness(1.1); }
+a.link-success { color: var(--brand-green)!important; }
+.navbar-dark .navbar-brand strong { letter-spacing:.5px; }
+.carousel-caption h1, .carousel-caption p { text-shadow: 0 2px 10px rgba(0,0,0,.45); }
+.card-title { color: var(--brand-dark); }
+footer a { color: var(--brand-light); }
